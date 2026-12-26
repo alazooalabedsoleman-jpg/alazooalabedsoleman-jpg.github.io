@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.alazooalabedsoleman_jpg.twa",
+        "sha256_cert_fingerprints": ["90:1D:8D:CD:9F:D1:0D:5E:38:BE:A9:6B:7D:F3:02:25:8D:4D:7B:45:AE:0C:9E:68:22:23:38:5C:83:2A:14:7F"]
+      }
+    }]
